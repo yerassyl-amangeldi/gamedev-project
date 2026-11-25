@@ -8,13 +8,10 @@ public class Health : MonoBehaviour
     public int hp;
     public TextMeshProUGUI hpText;
     public Transform heartsRoot;     
-    public AudioClip hurtClip;
-    public AudioClip healClip;
 
     int maxHp;
     bool invincible;
     Renderer rend;
-    AudioSource src;
 
     void Start()
     {
@@ -22,7 +19,6 @@ public class Health : MonoBehaviour
         hp = stats.startHp;
         maxHp = stats.maxHp;
         rend = GetComponentInChildren<Renderer>();
-        src = GetComponent<AudioSource>();
         UpdateUI();
     }
 
@@ -33,7 +29,7 @@ public class Health : MonoBehaviour
         hp -= dmg;
         Debug.Log("HP: " + hp);
         UpdateUI();
-        Play(hurtClip);
+        SoundManager.Play(Sound.Hit);
 
         if (hp <= 0)
         {
@@ -48,7 +44,7 @@ public class Health : MonoBehaviour
         hp = Mathf.Min(hp + amount, maxHp);
         Debug.Log("HP: " + hp);
         UpdateUI();
-        Play(healClip);
+        SoundManager.Play(Sound.Heal);
     }
 
     IEnumerator Invincibility()
@@ -65,6 +61,7 @@ public class Health : MonoBehaviour
 
     void GameOver()
     {
+        SoundManager.Play(Sound.Lose);
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
@@ -76,10 +73,5 @@ public class Health : MonoBehaviour
     {
         heartsRoot.GetChild(i).gameObject.SetActive(i < hp);
     }
-    }
-
-    void Play(AudioClip clip)
-    {
-        if (src != null && clip != null) src.PlayOneShot(clip);
     }
 }

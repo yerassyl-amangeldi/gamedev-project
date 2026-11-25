@@ -48,6 +48,7 @@ public class EnemyCharger : MonoBehaviour
                     rend.material.color = windUpColor;
                     timer = stats.windUpTime;
                     state = State.WindUp;
+                    SoundManager.Play(Sound.WindUp);
                 }
                 break;
 

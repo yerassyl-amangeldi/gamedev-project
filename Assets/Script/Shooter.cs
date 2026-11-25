@@ -3,16 +3,13 @@ using UnityEngine;
 public class Shooter : MonoBehaviour
 {
     public GameObject bulletPrefab;
-    public AudioClip shootClip;
 
     private float nextShot;
     private Vector3 aimDir = Vector3.forward;
-    private AudioSource src;
     private PlayerStats stats;
 
     private void Start()
     {
-        src = GetComponent<AudioSource>();
         stats = GetComponent<Movement>().stats;
     }
 
@@ -31,6 +28,6 @@ public class Shooter : MonoBehaviour
         GameObject bullet = Instantiate(bulletPrefab, pos, Quaternion.LookRotation(aimDir));
         bullet.GetComponent<Bullet>().speed = stats.bulletSpeed;
 
-        if (src != null && shootClip != null) src.PlayOneShot(shootClip);
+        SoundManager.Play(Sound.Shoot);
     }
 }

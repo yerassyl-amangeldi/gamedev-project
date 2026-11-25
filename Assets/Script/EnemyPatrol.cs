@@ -54,6 +54,7 @@ public class EnemyPatrol : MonoBehaviour
                     rend.material.color = windUpColor;
                     timer = stats.windUpTime;
                     state = State.WindUp;
+                    SoundManager.Play(Sound.WindUp);
                 }
                 else if (dist > stats.loseDistance)
                 {

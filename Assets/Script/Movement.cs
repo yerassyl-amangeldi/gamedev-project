@@ -10,10 +10,8 @@ public class Movement : MonoBehaviour
     public PlayerStats stats;
     public TextMeshProUGUI coinText;
     public TextMeshProUGUI messageText;
-    public AudioClip coinClip;
 
     private Rigidbody rb;
-    private AudioSource src;
     private Shooter shooter;
     private Vector2 move;
     private bool fireHeld;
@@ -26,7 +24,6 @@ public class Movement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
         rb.freezeRotation = true;
-        src = GetComponent<AudioSource>();
         shooter = GetComponent<Shooter>();
         playerInput = GetComponent<PlayerInput>();
 
@@ -49,6 +46,7 @@ public class Movement : MonoBehaviour
         {
             rb.AddForce(Vector3.up * stats.jumpForce);
             onGround = false;
+            SoundManager.Play(Sound.Jump);
         }
     }
 
@@ -79,14 +77,14 @@ public class Movement : MonoBehaviour
             Destroy(other.gameObject);
             coins++;
             if (coinText != null) coinText.text = "SCORE " + coins;
-            if (src != null && coinClip != null) src.PlayOneShot(coinClip);
+            SoundManager.Play(Sound.Pickup);
         }
 
         if (other.CompareTag("Exit"))
         {
             if (gateAnimator != null && gateAnimator.GetBool("Open"))
             {
-
+                SoundManager.Play(Sound.Win);
                 SaveSystem.CompleteLevel(SceneManager.GetActiveScene().buildIndex, coins);
                 int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
 
@@ -132,6 +130,7 @@ public class Movement : MonoBehaviour
 
     private void Restart()
     {
+        SoundManager.Play(Sound.Lose);
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }

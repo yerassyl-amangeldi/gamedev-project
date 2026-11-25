@@ -46,6 +46,7 @@ public class EnemyShooter : MonoBehaviour
                     rend.material.color = windUpColor;
                     timer = stats.windUpTime;
                     state = State.WindUp;
+                    SoundManager.Play(Sound.WindUp);
                 }
                 break;
 
@@ -65,6 +66,7 @@ public class EnemyShooter : MonoBehaviour
 
             case State.Shoot:
                 Fire();
+                SoundManager.Play(Sound.EnemyShot);
                 rend.material.color = normalColor;
                 MoveToNewSpot();
                 timer = stats.cooldownTime;

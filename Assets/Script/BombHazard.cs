@@ -26,6 +26,7 @@ public class BombHazard : Hazard
             if (h != null) h.TakeDamage(items.bombExplosionDamage);
         }
 
+        SoundManager.Play(Sound.Explosion);
         ShowExplosion();
         Destroy(gameObject);
     }

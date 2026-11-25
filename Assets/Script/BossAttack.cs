@@ -18,20 +18,22 @@ public class BossAttack : MonoBehaviour
 
     IEnumerator AttackRoutine()
     {
-        yield return new WaitForSeconds(stats.firstDelay);
+        float delay = stats.firstDelay;
 
         while (true)
         {
+            yield return new WaitForSeconds(delay / 2f);
+            SoundManager.Play(Sound.BossWindUp);
+            yield return new WaitForSeconds(delay / 2f);
             Shoot();
+            SoundManager.Play(Sound.EnemyShot);
 
-            float delay = stats.attackInterval;
+            delay = stats.attackInterval;
 
             if (health.CurrentHp == stats.rageHp)
             {
                 delay = stats.rageInterval;
             }
-
-            yield return new WaitForSeconds(delay);
         }
     }
 

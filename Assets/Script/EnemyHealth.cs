@@ -19,7 +19,12 @@ public class EnemyHealth : MonoBehaviour
 
         if (hp <= 0)
         {
+            SoundManager.Play(Sound.Death);
             Destroy(gameObject);
+        }
+        else
+        {
+            SoundManager.Play(Sound.EnemyHit);
         }
     }
 }

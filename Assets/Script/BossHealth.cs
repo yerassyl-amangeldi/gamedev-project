@@ -35,6 +35,7 @@ public class BossHealth : MonoBehaviour
         currentHp = Mathf.Max(0, currentHp);
 
         UpdateHPText();
+        SoundManager.Play(Sound.EnemyHit);
 
         Debug.Log("Boss HP: " + currentHp);
 
@@ -42,6 +43,8 @@ public class BossHealth : MonoBehaviour
         if (currentHp <= 0)
         {
             Debug.Log("BOSS DEFEATED!");
+            SoundManager.Play(Sound.Death);
+            SoundManager.Play(Sound.Win);
 
             Time.timeScale = 1f;
             SaveSystem.CompleteLevel(SceneManager.GetActiveScene().buildIndex, 0);
