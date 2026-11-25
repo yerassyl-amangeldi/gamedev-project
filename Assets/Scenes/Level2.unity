@@ -1918,6 +1918,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1064238074
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6207667711619182398, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_Name
+      value: Audio
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7172226183603674214, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e760ef2b79e1948538cff40b84f170af, type: 3}
 --- !u!1 &1289490151
 GameObject:
   m_ObjectHideFlags: 0
@@ -2664,7 +2721,6 @@ GameObject:
   - component: {fileID: 1466330534}
   - component: {fileID: 1466330540}
   - component: {fileID: 1466330541}
-  - component: {fileID: 1466330544}
   - component: {fileID: 1466330543}
   - component: {fileID: 1466330542}
   - component: {fileID: 1466330545}
@@ -2779,7 +2835,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
   bulletPrefab: {fileID: 8979041293106347170, guid: 373985306c8ba40cc8aded6370c66dd2, type: 3}
-  shootClip: {fileID: 8300000, guid: 62176cda0e19e43c38eedd0c45318907, type: 3}
 --- !u!114 &1466330543
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2795,105 +2850,6 @@ MonoBehaviour:
   hp: 3
   hpText: {fileID: 0}
   heartsRoot: {fileID: 1491064237}
-  hurtClip: {fileID: 8300000, guid: b8afbe044ff144c63b8a6ffc84c856a3, type: 3}
-  healClip: {fileID: 8300000, guid: cc3db1d93daa24ae4be8de98163d691f, type: 3}
---- !u!82 &1466330544
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1466330533}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 0
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!114 &1466330545
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2910,7 +2866,6 @@ MonoBehaviour:
   stats: {fileID: 11400000, guid: 2699536bb4a54c9b9082caa0e4de4786, type: 2}
   coinText: {fileID: 1289490153}
   messageText: {fileID: 1565277344}
-  coinClip: {fileID: 0}
 --- !u!114 &1466330546
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5421,3 +5376,4 @@ SceneRoots:
   - {fileID: 1046248983}
   - {fileID: 162897552}
   - {fileID: 1446593861}
+  - {fileID: 1064238074}
