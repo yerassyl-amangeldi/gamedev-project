@@ -9,7 +9,7 @@ public class ProfileSettings : MonoBehaviour
     public Toggle fullscreenToggle;
     public Toggle musicToggle;
     public Slider volumeSlider;
-    public AudioSource bgSound;
+    public Slider sfxSlider;
 
     void Start()
     {
@@ -19,8 +19,8 @@ public class ProfileSettings : MonoBehaviour
         fullscreenToggle.isOn = data.fullscreen;
         musicToggle.isOn = data.music;
         volumeSlider.value = data.volume;
-        bgSound.mute = !data.music;
-        bgSound.volume = data.volume;
+        if (sfxSlider != null) sfxSlider.value = data.sfxVolume;
+        MusicManager.ApplyVolume();
     }
 
     public void SaveName(string value)
@@ -44,8 +44,8 @@ public class ProfileSettings : MonoBehaviour
 
     public void SetMusic(bool isOn)
     {
-        bgSound.mute = !isOn;
         SaveSystem.Data.music = isOn;
+        MusicManager.ApplyVolume();
         SaveSystem.Save();
     }
 

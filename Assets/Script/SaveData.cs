@@ -10,5 +10,6 @@ public class SaveData
     public int playerColor = 0;
     public bool music = true;
     public float volume = 1f;
+    public float sfxVolume = 1f;
     public bool fullscreen = true;
 }

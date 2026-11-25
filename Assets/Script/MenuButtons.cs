@@ -3,7 +3,6 @@ using UnityEngine.SceneManagement;
 
 public class MenuButtons : MonoBehaviour
 {
-    public AudioSource bgSound;
     public GameObject settingsPanel;
     public GameObject levelSelectPanel;
 
@@ -35,10 +34,18 @@ public class MenuButtons : MonoBehaviour
 
     public void SetVolume(float value)
     {
-        bgSound.volume = value;
         SaveSystem.Data.volume = value;
+        MusicManager.ApplyVolume();
         SaveSystem.Save();
     }
+
+    public void SetSfxVolume(float value)
+    {
+        SaveSystem.Data.sfxVolume = value;
+        MusicManager.ApplyVolume();
+        SaveSystem.Save();
+    }
+
     private void OnApplicationPause(bool paused)
     {
         if (paused) SaveSystem.Save();
