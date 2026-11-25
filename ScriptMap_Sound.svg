@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 720" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="720" fill="#ffffff"/>
+  <text x="650" y="40" font-size="28" font-weight="bold" text-anchor="middle">Gate Runner — Sound Script Map</text>
+  <g text-anchor="middle">
+    <rect x="40" y="90" width="300" height="70" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="190" y="120" font-size="17" font-weight="bold">Movement, Health, Shooter</text>
+    <text x="190" y="142" font-size="13">Jump, Pickup, Win, Lose, Hit, Heal, Shoot</text>
+    <rect x="40" y="180" width="300" height="70" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="190" y="210" font-size="17" font-weight="bold">EnemyPatrol / Shooter / Charger</text>
+    <text x="190" y="232" font-size="13">WindUp, EnemyShot</text>
+    <rect x="40" y="270" width="300" height="70" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="190" y="300" font-size="17" font-weight="bold">EnemyHealth, Boss, BombHazard</text>
+    <text x="190" y="322" font-size="13">EnemyHit, Death, BossWindUp, Explosion, Win</text>
+    <rect x="40" y="360" width="300" height="70" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="190" y="390" font-size="17" font-weight="bold">All UI buttons</text>
+    <text x="190" y="412" font-size="13">Click</text>
+    <rect x="40" y="470" width="300" height="70" rx="8" fill="#ead9ff" stroke="#333"/>
+    <text x="190" y="500" font-size="17" font-weight="bold">PauseMenu</text>
+    <text x="190" y="522" font-size="13">SetPaused(true / false)</text>
+    <rect x="40" y="560" width="300" height="70" rx="8" fill="#ead9ff" stroke="#333"/>
+    <text x="190" y="590" font-size="17" font-weight="bold">MenuButtons, ProfileSettings</text>
+    <text x="190" y="612" font-size="13">Music slider, SFX slider, Music toggle</text>
+
+    <rect x="530" y="90" width="260" height="70" rx="8" fill="#fff4c2" stroke="#333"/>
+    <text x="660" y="120" font-size="18" font-weight="bold">SoundBank (Sounds.asset)</text>
+    <text x="660" y="142" font-size="13">clips, volume, pitch 0.92–1.08</text>
+    <rect x="530" y="250" width="260" height="70" rx="8" fill="#ffd6d6" stroke="#333" stroke-width="2"/>
+    <text x="660" y="280" font-size="20" font-weight="bold">SoundManager</text>
+    <text x="660" y="302" font-size="13">Play(Sound), 8 AudioSources</text>
+    <rect x="530" y="470" width="260" height="70" rx="8" fill="#ffd6d6" stroke="#333" stroke-width="2"/>
+    <text x="660" y="500" font-size="20" font-weight="bold">MusicManager</text>
+    <text x="660" y="522" font-size="13">1 s crossfade, DontDestroyOnLoad</text>
+    <rect x="530" y="600" width="260" height="60" rx="8" fill="#e0e0e0" stroke="#333"/>
+    <text x="660" y="626" font-size="17" font-weight="bold">SaveSystem → save.json</text>
+    <text x="660" y="646" font-size="13">volume, sfxVolume, music</text>
+
+    <rect x="940" y="90" width="320" height="570" rx="12" fill="#f4f4f4" stroke="#333"/>
+    <text x="1100" y="125" font-size="20" font-weight="bold">AudioMixer (GameMixer)</text>
+    <text x="1100" y="180" font-size="17">Master</text>
+    <rect x="990" y="250" width="220" height="70" rx="8" fill="#d7f2dc" stroke="#333"/>
+    <text x="1100" y="280" font-size="18" font-weight="bold">SFX</text>
+    <text x="1100" y="302" font-size="13">SFXVolume (dB)</text>
+    <rect x="990" y="370" width="220" height="70" rx="8" fill="#d7f2dc" stroke="#333"/>
+    <text x="1100" y="400" font-size="18" font-weight="bold">Music</text>
+    <text x="1100" y="422" font-size="13">MusicVolume (dB)</text>
+    <rect x="990" y="480" width="220" height="90" rx="8" fill="#d7f2dc" stroke="#333"/>
+    <text x="1100" y="508" font-size="18" font-weight="bold">MusicTracks</text>
+    <text x="1100" y="530" font-size="13">Normal: −8 dB, no filter</text>
+    <text x="1100" y="550" font-size="13">Paused: −18 dB, lowpass 800 Hz</text>
+  </g>
+  <g stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="340" y1="125" x2="528" y2="262"/>
+    <line x1="340" y1="215" x2="528" y2="274"/>
+    <line x1="340" y1="305" x2="528" y2="290"/>
+    <line x1="340" y1="395" x2="528" y2="308"/>
+    <line x1="340" y1="505" x2="528" y2="505"/>
+    <line x1="340" y1="585" x2="528" y2="530"/>
+    <line x1="340" y1="612" x2="528" y2="630"/>
+    <line x1="660" y1="250" x2="660" y2="162"/>
+    <line x1="660" y1="540" x2="660" y2="598"/>
+    <line x1="790" y1="285" x2="988" y2="285"/>
+    <line x1="790" y1="510" x2="988" y2="520"/>
+    <line x1="1100" y1="480" x2="1100" y2="442"/>
+    <path d="M1210 405 H1240 V175 H1135"/>
+    <line x1="1100" y1="250" x2="1100" y2="190"/>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="395" y="150">SoundManager.Play(...)</text>
+    <text x="670" y="210">takes clips</text>
+    <text x="670" y="575">reads volume</text>
+    <text x="835" y="275">sound output</text>
+    <text x="800" y="500">music, snapshots, dB</text>
+  </g>
+  <text x="40" y="690" font-size="15" fill="#333">Volume in decibels: Log10(value) × 20. Pause uses a snapshot and unscaled time, because Time.timeScale = 0.</text>
+</svg>
