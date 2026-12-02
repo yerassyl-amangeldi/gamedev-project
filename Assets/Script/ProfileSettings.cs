@@ -10,6 +10,7 @@ public class ProfileSettings : MonoBehaviour
     public Toggle musicToggle;
     public Slider volumeSlider;
     public Slider sfxSlider;
+    public Toggle effectsToggle;
 
     void Start()
     {
@@ -20,6 +21,7 @@ public class ProfileSettings : MonoBehaviour
         musicToggle.isOn = data.music;
         volumeSlider.value = data.volume;
         if (sfxSlider != null) sfxSlider.value = data.sfxVolume;
+        if (effectsToggle != null) effectsToggle.isOn = data.effects;
         MusicManager.ApplyVolume();
     }
 
@@ -46,6 +48,13 @@ public class ProfileSettings : MonoBehaviour
     {
         SaveSystem.Data.music = isOn;
         MusicManager.ApplyVolume();
+        SaveSystem.Save();
+    }
+
+    public void SetEffects(bool isOn)
+    {
+        SaveSystem.Data.effects = isOn;
+        EffectManager.ApplySettings();
         SaveSystem.Save();
     }
 
