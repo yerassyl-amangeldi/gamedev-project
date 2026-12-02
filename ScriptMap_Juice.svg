@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 700" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="1300" height="700" fill="#ffffff"/>
+  <text x="650" y="40" font-size="28" font-weight="bold" text-anchor="middle">Gate Runner — Juice Script Map</text>
+  <g text-anchor="middle">
+    <rect x="40" y="80" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="107" font-size="17" font-weight="bold">Bullet</text>
+    <text x="200" y="128" font-size="13">hits something → Hit particles</text>
+    <rect x="40" y="160" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="187" font-size="17" font-weight="bold">EnemyHealth, BossHealth</text>
+    <text x="200" y="208" font-size="13">hit → Flash; death → Death + Shake + HitStop</text>
+    <rect x="40" y="240" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="267" font-size="17" font-weight="bold">Health (player)</text>
+    <text x="200" y="288" font-size="13">hit → Hit + Shake + HitStop; heal → Pickup</text>
+    <rect x="40" y="320" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="347" font-size="17" font-weight="bold">Movement</text>
+    <text x="200" y="368" font-size="13">coin → Pickup; landing → Land</text>
+    <rect x="40" y="400" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="427" font-size="17" font-weight="bold">SurvivalTimer, WinScreen</text>
+    <text x="200" y="448" font-size="13">gate opens / win screen → Win</text>
+    <rect x="40" y="480" width="320" height="64" rx="8" fill="#dbe6ff" stroke="#333"/>
+    <text x="200" y="507" font-size="17" font-weight="bold">BombHazard</text>
+    <text x="200" y="528" font-size="13">explosion → Shake</text>
+    <rect x="40" y="580" width="320" height="64" rx="8" fill="#ead9ff" stroke="#333"/>
+    <text x="200" y="607" font-size="17" font-weight="bold">ProfileSettings</text>
+    <text x="200" y="628" font-size="13">Effects toggle → save.json</text>
+
+    <rect x="500" y="260" width="300" height="110" rx="10" fill="#ffd6d6" stroke="#333" stroke-width="2"/>
+    <text x="650" y="292" font-size="21" font-weight="bold">EffectManager</text>
+    <text x="650" y="316" font-size="13">Play(Effect, position)</text>
+    <text x="650" y="336" font-size="13">Shake, HitStop, Flash</text>
+    <text x="650" y="356" font-size="13">checks: effects on?</text>
+    <rect x="500" y="460" width="300" height="64" rx="8" fill="#e0e0e0" stroke="#333"/>
+    <text x="650" y="487" font-size="17" font-weight="bold">FpsCounter</text>
+    <text x="650" y="508" font-size="13">FPS on screen, target 60</text>
+
+    <rect x="940" y="80" width="320" height="70" rx="8" fill="#fff4c2" stroke="#333"/>
+    <text x="1100" y="108" font-size="17" font-weight="bold">Particle prefabs</text>
+    <text x="1100" y="130" font-size="13">Hit, Pickup, Death, Land, Win</text>
+    <rect x="940" y="190" width="320" height="70" rx="8" fill="#fff4c2" stroke="#333"/>
+    <text x="1100" y="218" font-size="17" font-weight="bold">Camera</text>
+    <text x="1100" y="240" font-size="13">Shake moves it, then puts it back</text>
+    <rect x="940" y="300" width="320" height="70" rx="8" fill="#fff4c2" stroke="#333"/>
+    <text x="1100" y="328" font-size="17" font-weight="bold">Time.timeScale</text>
+    <text x="1100" y="350" font-size="13">HitStop: 0.01 for 0.05 s → back to 1</text>
+    <rect x="940" y="410" width="320" height="80" rx="8" fill="#d7f2dc" stroke="#333"/>
+    <text x="1100" y="438" font-size="17" font-weight="bold">HitFlash shader (Shader Graph)</text>
+    <text x="1100" y="460" font-size="13">Lerp(Base Color, Flash Color, Flash Amount)</text>
+    <text x="1100" y="478" font-size="13">+ emission, so bloom makes it glow</text>
+    <rect x="940" y="530" width="320" height="70" rx="8" fill="#d7f2dc" stroke="#333"/>
+    <text x="1100" y="558" font-size="17" font-weight="bold">Volume (post-processing)</text>
+    <text x="1100" y="580" font-size="13">Bloom, Color Adjustments, Vignette</text>
+  </g>
+  <g stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)">
+    <line x1="360" y1="112" x2="498" y2="275"/>
+    <line x1="360" y1="192" x2="498" y2="290"/>
+    <line x1="360" y1="272" x2="498" y2="305"/>
+    <line x1="360" y1="352" x2="498" y2="320"/>
+    <line x1="360" y1="432" x2="498" y2="340"/>
+    <line x1="360" y1="512" x2="498" y2="355"/>
+    <line x1="360" y1="612" x2="560" y2="372"/>
+    <line x1="800" y1="275" x2="938" y2="120"/>
+    <line x1="800" y1="295" x2="938" y2="225"/>
+    <line x1="800" y1="315" x2="938" y2="335"/>
+    <line x1="800" y1="340" x2="938" y2="450"/>
+    <line x1="800" y1="360" x2="938" y2="560"/>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="395" y="150">EffectManager.Play / Shake / ...</text>
+    <text x="850" y="180">spawns</text>
+    <text x="850" y="410">Flash</text>
+    <text x="830" y="490">on / off</text>
+  </g>
+  <text x="40" y="680" font-size="15" fill="#333">Readability: short small bursts, bloom threshold 1, light vignette, FPS label at top center away from controls.</text>
+</svg>
