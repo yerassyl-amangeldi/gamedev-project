@@ -12,4 +12,5 @@ public class SaveData
     public float volume = 1f;
     public float sfxVolume = 1f;
     public bool fullscreen = true;
+    public bool effects = true;
 }
