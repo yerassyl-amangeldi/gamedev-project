@@ -25,6 +25,7 @@ public class SurvivalTimer : MonoBehaviour
             won = true;
             Debug.Log("YOU WIN!");
             gateAnimator.SetBool("Open", true);
+            EffectManager.Play(Effect.Win, gateAnimator.transform.position);
             if (spawner != null) spawner.StopSpawning();
             if (timerText != null) timerText.text = "Gate is open!";
         }

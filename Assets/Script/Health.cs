@@ -30,6 +30,9 @@ public class Health : MonoBehaviour
         Debug.Log("HP: " + hp);
         UpdateUI();
         SoundManager.Play(Sound.Hit);
+        EffectManager.Play(Effect.Hit, transform.position);
+        EffectManager.Shake(0.2f, 0.25f);
+        EffectManager.HitStop(0.05f);
 
         if (hp <= 0)
         {
@@ -45,6 +48,7 @@ public class Health : MonoBehaviour
         Debug.Log("HP: " + hp);
         UpdateUI();
         SoundManager.Play(Sound.Heal);
+        EffectManager.Play(Effect.Pickup, transform.position);
     }
 
     IEnumerator Invincibility()

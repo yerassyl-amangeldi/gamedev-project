@@ -36,6 +36,7 @@ public class BossHealth : MonoBehaviour
 
         UpdateHPText();
         SoundManager.Play(Sound.EnemyHit);
+        EffectManager.Flash(GetComponent<Renderer>());
 
         Debug.Log("Boss HP: " + currentHp);
 

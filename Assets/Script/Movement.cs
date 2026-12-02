@@ -78,6 +78,7 @@ public class Movement : MonoBehaviour
             coins++;
             if (coinText != null) coinText.text = "SCORE " + coins;
             SoundManager.Play(Sound.Pickup);
+            EffectManager.Play(Effect.Pickup, other.transform.position);
         }
 
         if (other.CompareTag("Exit"))
@@ -114,6 +115,9 @@ public class Movement : MonoBehaviour
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Enemy")) Restart();
+
+        if (collision.relativeVelocity.y > 4f && collision.GetContact(0).normal.y > 0.5f)
+            EffectManager.Play(Effect.Land, collision.GetContact(0).point);
     }
 
     private void OnCollisionStay(Collision collision)

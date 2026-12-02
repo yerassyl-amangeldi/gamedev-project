@@ -28,6 +28,7 @@ public class Bullet : MonoBehaviour
             Destroy(h.gameObject);        
         }
 
+        EffectManager.Play(Effect.Hit, transform.position);
         Destroy(gameObject);             
     }
 }

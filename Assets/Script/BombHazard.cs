@@ -27,6 +27,7 @@ public class BombHazard : Hazard
         }
 
         SoundManager.Play(Sound.Explosion);
+        EffectManager.Shake(0.3f, 0.3f);
         ShowExplosion();
         Destroy(gameObject);
     }
